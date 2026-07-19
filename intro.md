@@ -91,3 +91,6 @@ z1 represents "I" in the context of "love llamas".
 z2 represents "love" in the context of "I" and "llamas".
 z3 represents "llamas" in the context of "I love".
 So every word gets its own context-aware vector instead of compressing everything into one fixed-size vector.
+
+
+
